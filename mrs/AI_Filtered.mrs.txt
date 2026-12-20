@@ -18,6 +18,7 @@
 +.anthropic.team
 +.antigravity-unleash.goog
 +.antigravity.google
++.antigravity.google.com
 +.antspace.dev
 +.anythingllm.com
 +.api.statsig.com
@@ -106,6 +107,7 @@
 +.featuregates.org
 +.flow.google
 +.flow.google.com
++.g.ai
 +.gateway.ai.cloudflare.com
 +.gateway.icloud.com
 +.geller-pa.googleapis.com
@@ -187,6 +189,7 @@
 +.openai.org
 +.openaiapi-site.azureedge.net
 +.openaicom.imgix.net
++.openaifoundation.org
 +.openaimerge.com
 +.openart.ai
 +.openclaw.ai
@@ -205,6 +208,7 @@
 +.proactivebackend-pa.googleapis.com
 +.qoder.com
 +.qwen.ai
++.qwen.com
 +.qwenlm.ai
 +.replicate.com
 +.replika.com
@@ -224,6 +228,7 @@
 +.stripe.com
 +.synthesia.io
 +.syntx.ai
++.tabbit.ai
 +.tabnine.com
 +.talkai.info
 +.tapnow.ai
@@ -232,6 +237,7 @@
 +.tripo3d.ai
 +.turn.livekit.cloud
 +.typesafe.ai
++.undetectable.ai
 +.vibes.ai
 +.windsurf.build
 +.windsurf.com
@@ -241,8 +247,12 @@
 +.youmind.site
 +.zed.dev
 ai.google.dev
+aicode.clients.google.com
+aicode.clients6.google.com
 aistudio.google.com
+alkalicore-pa.clients.google.com
 alkalicore-pa.clients6.google.com
+alkalimakersuite-pa.clients.google.com
 alkalimakersuite-pa.clients6.google.com
 anthropic-com.ghost.io
 anthropic.auth0.com
@@ -251,6 +261,7 @@ antigravity-pa.googleapis.com
 antigravity-unleash.goog
 antigravity.google
 antigravity.googleapis.com
+antigravity.static.usercontent.goog
 api-iam.intercom.io
 api.elevenlabs.io
 api.githubcopilot.com
@@ -322,5 +333,6 @@ robinfrontend-pa.googleapis.com
 servd-anthropic-website.b-cdn.net
 static.cloudflareinsights.com
 sydney.bing.com
+webchannel-alkalimakersuite-pa.clients.google.com
 webchannel-alkalimakersuite-pa.clients6.google.com
 www.bing.com
